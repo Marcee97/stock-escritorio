@@ -1,0 +1,8 @@
+files:
+  - "**/*"
+  - "backend/**/*"
+
+extraResources:
+  - from: "backend"
+    to: "backend"
+

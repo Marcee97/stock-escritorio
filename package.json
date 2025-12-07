@@ -1,0 +1,38 @@
+{
+  "name": "bikes-electron",
+  "version": "1.0.0",
+  "description": "Sistema Stock",
+  "main": "main.js",
+  "scripts": {
+    "dev": "electron .",
+    "build": "electron-builder"
+  },
+  "type": "module",
+  "build": {
+    "appId": "com.bikes.electron",
+    "productName": "BikesElectron",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+  "index.html",
+  "main.js",
+  "preload.js",
+  "renderer.js",
+  {
+    "from": "backend",
+    "to": "backend",
+    "filter": ["**/*"]
+  }
+]
+,
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "devDependencies": {
+    "electron": "^39.2.6",
+    "electron-builder": "^26.0.12",
+    "standard": "^17.1.2"
+  }
+}
